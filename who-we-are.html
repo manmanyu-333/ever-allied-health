@@ -6,12 +6,36 @@
   <meta name="robots" content="index, follow">
   <meta name="author" content="Vanessa Tam, Ever Allied Health">
 
-  <title>Who We Are | Ever Allied Health</title>
+  <title>Who We Are | Mobile Physiotherapy Melbourne | Ever Allied Health</title>
   <meta name="description" content="Learn about Ever Allied Health's philosophy, team and approach to mobile physiotherapy across Melbourne. Led by Vanessa Tam, AHPRA registered physiotherapist." />
 
-  <link rel="canonical" href="https://everalliedhealth.com.au/who-we-are">
+  <link rel="canonical" href="https://www.everalliedhealth.com.au/who-we-are">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Who We Are | Ever Allied Health">
+  <meta property="og:description" content="Meet Vanessa Tam and the philosophy behind Ever Allied Health, a mobile physiotherapy practice in Melbourne.">
+  <meta property="og:url" content="https://www.everalliedhealth.com.au/who-we-are">
+  <meta property="og:site_name" content="Ever Allied Health">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:image" content="https://www.everalliedhealth.com.au/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Who We Are | Ever Allied Health">
+  <meta name="twitter:description" content="Meet Vanessa Tam and the philosophy behind Ever Allied Health, a mobile physiotherapy practice in Melbourne.">
+  <meta name="twitter:image" content="https://www.everalliedhealth.com.au/og-image.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.everalliedhealth.com.au/"},
+      {"@type": "ListItem", "position": 2, "name": "Who We Are", "item": "https://www.everalliedhealth.com.au/who-we-are"}
+    ]
+  }
+  </script>
 
   <link rel="stylesheet" href="styles.css" />
 
@@ -57,7 +81,8 @@
       gap: 52px;
     }
 
-    .wwa-hero-content p {
+    .wwa-hero-content p,
+    .wwa-hero-content h1 {
       font-family: var(--font-serif);
       font-size: 32px;
       font-weight: 400;
@@ -226,7 +251,8 @@
     @media (max-width: 1024px) {
       .wwa-hero { padding: 60px 32px; }
       .wwa-hero-content { gap: 40px; }
-      .wwa-hero-content p { font-size: 28px; line-height: 1.75; }
+      .wwa-hero-content p,
+      .wwa-hero-content h1 { font-size: 28px; line-height: 1.75; }
       .why-choose { padding: 100px 40px; gap: 56px; }
       .why-choose-grid { gap: 20px; }
       .wwa-philosophy { padding: 100px 24px; }
@@ -245,7 +271,8 @@
       /* Arrow not needed on mobile — user will naturally scroll */
       .wwa-scroll-arrow { display: none; }
       .wwa-hero-content { gap: 0; }
-      .wwa-hero-content p { font-size: 24px; line-height: 1.7; }
+      .wwa-hero-content p,
+      .wwa-hero-content h1 { font-size: 24px; line-height: 1.7; }
 
       .wwa-philosophy { padding: 72px 24px; }
       .wwa-philosophy .container { gap: 32px; }
@@ -277,7 +304,8 @@
         min-height: calc(100dvh - var(--nav-height));
         padding: 64px 20px;
       }
-      .wwa-hero-content p { font-size: 20px; line-height: 1.65; }
+      .wwa-hero-content p,
+      .wwa-hero-content h1 { font-size: 20px; line-height: 1.65; }
       .why-choose-heading { font-size: 26px; }
       .philosophy-card { padding: 28px 20px; }
     }
@@ -334,7 +362,7 @@
       <div class="wwa-hero-bg" aria-hidden="true"></div>
       <div class="wwa-hero-overlay" aria-hidden="true"></div>
       <div class="wwa-hero-content">
-        <p>Ever Allied Health is a mobile physiotherapy practice serving older adults and people living with disability across Melbourne's northern and eastern suburbs. We visit clients at home, because that's where life actually happens, and that's where the best care can be delivered.</p>
+        <h1>Ever Allied Health is a mobile physiotherapy practice serving older adults and people living with disability across Melbourne's northern and eastern suburbs. We visit clients at home, because that's where life actually happens, and that's where the best care can be delivered.</h1>
         <div class="wwa-scroll-arrow" aria-hidden="true">
           <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M6 10l8 8 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
