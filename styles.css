@@ -332,7 +332,16 @@ a {
   font-weight: 400;
   line-height: 1.1;
   color: #45441a;
-  margin-bottom: 32px;
+  margin-bottom: 20px;
+}
+
+.hero-location {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #45441a;
+  margin: 0 0 20px;
 }
 
 .hero-content .hero-tagline {
@@ -1095,6 +1104,92 @@ a {
 }
 
 /* --------------------------------------------------------------------------
+   FAQ
+   -------------------------------------------------------------------------- */
+.faq {
+  background: #ffffff;
+  padding: var(--section-pad-v) 24px;
+}
+
+.faq .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.faq .section-heading {
+  color: var(--color-dark-green);
+}
+
+.faq-intro {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--color-olive-mid);
+  text-align: center;
+  max-width: 680px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 860px;
+  margin-top: 24px;
+}
+
+.faq-item {
+  border: 1px solid var(--color-dark-green);
+  border-radius: 4px;
+  padding: 0;
+  background: transparent;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--color-dark-green);
+  padding: 24px 56px 24px 28px;
+  position: relative;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  position: absolute;
+  right: 28px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-sans);
+  font-size: 28px;
+  color: var(--color-gold);
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  content: '–';
+}
+
+.faq-item p {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--color-olive-mid);
+  padding: 0 28px 24px;
+}
+
+/* --------------------------------------------------------------------------
    Contact / Footer
    -------------------------------------------------------------------------- */
 .contact-footer {
@@ -1620,6 +1715,12 @@ a {
   /* Hero */
   .hero-bg-photo { background-position: 70% center; }
   .hero-content h1 { font-size: 40px; text-align: center; }
+  .hero-location { font-size: 16px; text-align: center; }
+  .faq { padding: 72px 24px; }
+  .faq-item summary { font-size: 20px; padding: 20px 48px 20px 20px; }
+  .faq-item summary::after { right: 20px; }
+  .faq-item p { padding: 0 20px 20px; font-size: 16px; }
+  .faq-intro { font-size: 17px; }
   .hero-content .hero-tagline { font-size: 17px; text-align: center; }
   .hero-content { padding: 80px 24px; text-align: center; }
   .btn-primary, .btn-outline-white { padding: 14px 20px; font-size: 12px; height: auto; }
@@ -1668,12 +1769,33 @@ a {
   /* Who We See */
   .who-we-see { padding: 72px 24px; }
   .who-we-see .container { padding: 0; }
-  .who-we-see-header { gap: 32px; }
-  .client-grid { grid-template-columns: 1fr; gap: 16px; }
-  .client-card { padding: 24px; }
-  .who-we-see-intro { font-size: 17px; }
-  .who-we-see-buttons { flex-direction: column; align-items: stretch; }
-  .btn-wws-primary, .btn-wws-outline { width: 100%; max-width: none; }
+  .who-we-see-header {
+    gap: 32px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .client-grid { grid-template-columns: 1fr; gap: 16px; width: 100%; max-width: 100%; }
+  .client-card { padding: 24px; width: 100%; max-width: 100%; box-sizing: border-box; }
+  .who-we-see-intro { font-size: 17px; max-width: 100%; }
+  .who-we-see-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .btn-wws-primary, .btn-wws-outline {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    white-space: nowrap;
+    font-size: 15px;
+    letter-spacing: 1px;
+    padding: 16px;
+    text-align: center;
+  }
 
   /* Funding */
   .funding { padding: 72px 24px; }

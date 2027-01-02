@@ -13,7 +13,7 @@
        PAGE TITLE & DESCRIPTION
        =================================================================== -->
   <title>Ever Allied Health | Mobile Physio Melbourne</title>
-  <meta name="description" content="In-home physiotherapy across Melbourne's northern & eastern suburbs. Led by Vanessa Tam. NDIS registered. Aged care. Rosanna, Heidelberg, Reservoir, Kew & beyond." />
+  <meta name="description" content="In-home physiotherapy across Melbourne's CBD, northern and eastern suburbs. Led by Vanessa Tam. NDIS, aged care and private home visits from Rosanna." />
 
   <!-- ===================================================================
        LOCATION SIGNALS
@@ -26,9 +26,10 @@
   <!-- ===================================================================
        CANONICAL & PRECONNECT
        =================================================================== -->
-  <link rel="canonical" href="https://everalliedhealth.com.au/">
+  <link rel="canonical" href="https://www.everalliedhealth.com.au/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 
   <!-- ===================================================================
        OPEN GRAPH TAGS (Social Media)
@@ -36,11 +37,13 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ever Allied Health | Mobile Physiotherapy Melbourne">
   <meta property="og:description" content="Mobile physiotherapy for older adults and people living with disability across Melbourne. Led by Vanessa Tam. We come to you.">
-  <meta property="og:url" content="https://everalliedhealth.com.au">
+  <meta property="og:url" content="https://www.everalliedhealth.com.au/">
   <meta property="og:site_name" content="Ever Allied Health">
   <meta property="og:locale" content="en_AU">
-  <meta property="og:image" content="https://everalliedhealth.com.au/og-image.jpg">
-  <!-- TODO: create 1200x630px branded image for og-image.jpg -->
+  <meta property="og:image" content="https://www.everalliedhealth.com.au/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ever Allied Health mobile physiotherapy in Melbourne">
 
   <!-- ===================================================================
        TWITTER CARD TAGS
@@ -48,29 +51,37 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ever Allied Health | Mobile Physiotherapy Melbourne">
   <meta name="twitter:description" content="Mobile physiotherapy for older adults and people living with disability across Melbourne. Led by Vanessa Tam. We come to you.">
+  <meta name="twitter:image" content="https://www.everalliedhealth.com.au/og-image.jpg">
+  <meta name="twitter:image:alt" content="Ever Allied Health mobile physiotherapy in Melbourne">
 
   <!-- ===================================================================
-       STRUCTURED DATA — JSON-LD
-       Three separate blocks: LocalBusiness+MedicalBusiness, Person, BreadcrumbList
+       STRUCTURED DATA: JSON-LD
+       MedicalBusiness, Person, WebSite and FAQPage
        =================================================================== -->
 
-  <!-- BLOCK 1: LocalBusiness + MedicalBusiness Schema -->
+  <!-- BLOCK 1: MedicalBusiness schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "MedicalBusiness"],
+    "@type": ["MedicalBusiness", "LocalBusiness"],
+    "@id": "https://www.everalliedhealth.com.au/#business",
     "name": "Ever Allied Health",
     "legalName": "Ever Allied Health",
-    "description": "Mobile physiotherapy practice serving older adults and people living with disability across Melbourne's northern and eastern suburbs. Led by Vanessa Tam, AHPRA registered physiotherapist. NDIS registered and aged care approved. We visit clients at home across Rosanna, Heidelberg, Reservoir, Kew, Brunswick, Thomastown, Fawkner, Eltham, Bulleen and surrounding Melbourne suburbs.",
-    "url": "https://everalliedhealth.com.au",
-    "telephone": "0401685314",
+    "description": "Mobile physiotherapy practice serving older adults and people living with disability across Melbourne's CBD, northern and eastern suburbs. Led by Vanessa Tam, AHPRA registered physiotherapist. We visit clients at home across Rosanna, Heidelberg, Reservoir, Kew, Brunswick, Thomastown, Fawkner, Eltham, Bulleen and surrounding Melbourne suburbs.",
+    "url": "https://www.everalliedhealth.com.au/",
+    "logo": "https://www.everalliedhealth.com.au/assets/logo.svg",
+    "image": "https://www.everalliedhealth.com.au/og-image.jpg",
+    "telephone": "+61401685314",
     "email": "connect@everalliedhealth.com.au",
-    "foundingDate": "2024",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "ABN",
+      "value": "57 697 170 737"
+    },
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Rosanna",
       "addressLocality": "Rosanna",
-      "addressRegion": "Victoria",
+      "addressRegion": "VIC",
       "postalCode": "3084",
       "addressCountry": "AU"
     },
@@ -82,6 +93,7 @@
     "areaServed": [
       {"@type": "City", "name": "Melbourne"},
       {"@type": "AdministrativeArea", "name": "Victoria"},
+      {"@type": "Place", "name": "Melbourne CBD"},
       {"@type": "Place", "name": "Rosanna, Melbourne"},
       {"@type": "Place", "name": "Heidelberg, Melbourne"},
       {"@type": "Place", "name": "Reservoir, Melbourne"},
@@ -127,7 +139,7 @@
           "itemOffered": {
             "@type": "MedicalTherapy",
             "name": "NDIS Physiotherapy Melbourne",
-            "description": "Physiotherapy for NDIS participants — self-managed and plan-managed — across Melbourne"
+            "description": "Physiotherapy for self-managed and plan-managed NDIS participants across Melbourne"
           }
         },
         {
@@ -135,7 +147,7 @@
           "itemOffered": {
             "@type": "MedicalTherapy",
             "name": "Aged Care Physiotherapy Melbourne",
-            "description": "Physiotherapy for older adults across Melbourne's northern and eastern suburbs"
+            "description": "Physiotherapy for older adults receiving support at home across Melbourne's northern and eastern suburbs"
           }
         },
         {
@@ -143,7 +155,7 @@
           "itemOffered": {
             "@type": "MedicalTherapy",
             "name": "Falls Prevention Melbourne",
-            "description": "Evidence-based falls prevention and balance training delivered at home across Melbourne"
+            "description": "Falls prevention and mobility support delivered at home across Melbourne"
           }
         },
         {
@@ -158,6 +170,7 @@
     },
     "employee": {
       "@type": "Person",
+      "@id": "https://www.everalliedhealth.com.au/#vanessa-tam",
       "name": "Vanessa Tam",
       "jobTitle": "Principal Physiotherapist",
       "knowsAbout": [
@@ -170,22 +183,9 @@
         "Disability Support"
       ]
     },
-    "sameAs": [
-      "https://www.facebook.com/everalliedhealth",
-      "https://www.instagram.com/everalliedhealth",
-      "https://www.linkedin.com/company/everalliedhealth"
-    ],
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-      "opens": "08:00",
-      "closes": "18:00"
-    },
-    "priceRange": "$$",
     "currenciesAccepted": "AUD",
-    "paymentAccepted": "NDIS, Private",
-    "medicalSpecialty": "Physiotherapy",
-    "isAcceptingNewPatients": true
+    "paymentAccepted": "NDIS, My Aged Care Home Care Packages, Support at Home, Chronic Disease Management, Private",
+    "medicalSpecialty": "Physiotherapy"
   }
   </script>
 
@@ -194,21 +194,21 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": "https://www.everalliedhealth.com.au/#vanessa-tam",
     "name": "Vanessa Tam",
     "givenName": "Vanessa",
     "familyName": "Tam",
     "jobTitle": "Principal Physiotherapist",
     "description": "AHPRA registered physiotherapist and founder of Ever Allied Health, specialising in in-home aged care and disability physiotherapy across Melbourne's northern and eastern suburbs.",
-    "url": "https://everalliedhealth.com.au",
+    "url": "https://www.everalliedhealth.com.au/who-we-are",
+    "image": "https://www.everalliedhealth.com.au/assets/vanessa-headshot.png",
     "worksFor": {
-      "@type": "LocalBusiness",
-      "name": "Ever Allied Health",
-      "url": "https://everalliedhealth.com.au"
+      "@id": "https://www.everalliedhealth.com.au/#business"
     },
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Rosanna",
-      "addressRegion": "Victoria",
+      "addressRegion": "VIC",
       "addressCountry": "AU"
     },
     "areaServed": {
@@ -236,35 +236,92 @@
   }
   </script>
 
-  <!-- BLOCK 3: BreadcrumbList Schema -->
+  <!-- BLOCK 3: WebSite schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@type": "WebSite",
+    "@id": "https://www.everalliedhealth.com.au/#website",
+    "name": "Ever Allied Health",
+    "url": "https://www.everalliedhealth.com.au/",
+    "inLanguage": "en-AU",
+    "publisher": {
+      "@id": "https://www.everalliedhealth.com.au/#business"
+    }
+  }
+  </script>
+
+  <!-- BLOCK 4: FAQPage schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.everalliedhealth.com.au/#faq",
+    "url": "https://www.everalliedhealth.com.au/#faq",
+    "mainEntity": [
       {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://everalliedhealth.com.au"
+        "@type": "Question",
+        "name": "What is mobile physiotherapy with Ever Allied Health?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ever Allied Health is a mobile physiotherapy practice. We visit clients at home across Melbourne, because that is where life actually happens and where the best care can be delivered. There is no clinic visit and no travel for the client."
+        }
       },
       {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Who We Are",
-        "item": "https://everalliedhealth.com.au/#who-we-are"
+        "@type": "Question",
+        "name": "Which Melbourne areas do you cover?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We are based in Rosanna and service clients across Melbourne's CBD, northern and eastern suburbs. Listed areas include Fawkner, Thomastown, Reservoir, Brunswick, Preston, Bundoora, Greensborough, Watsonia, Macleod, Rosanna, Heidelberg, Kew, Bulleen, Eltham, Ivanhoe, Doncaster and Templestowe. If your suburb is not listed, we also service surrounding areas in Melbourne's north and east. Contact us to confirm we can reach you."
+        }
       },
       {
-        "@type": "ListItem",
-        "position": 3,
-        "name": "Who We See",
-        "item": "https://everalliedhealth.com.au/#who-we-see"
+        "@type": "Question",
+        "name": "Who do you see?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We work with older adults and people living with disability who want to stay in their own homes. We also support clients returning home after hospital, surgery or an acute health event, and private clients who prefer physiotherapy at home."
+        }
       },
       {
-        "@type": "ListItem",
-        "position": 4,
-        "name": "Contact",
-        "item": "https://everalliedhealth.com.au/#contact"
+        "@type": "Question",
+        "name": "What funding options do you accept?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We accept NDIS funding for self-managed and plan-managed participants, My Aged Care Home Care Packages, Support at Home through the Commonwealth Home Support Programme, Chronic Disease Management GP Management Plans where a gap may apply, and private fee-for-service clients."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do private clients need a referral?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Private clients can access mobile physiotherapy without a funding package or referral. You can call, email or complete the referral form. You do not need a formal referral document to start the conversation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does a home visit work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "After we confirm we can take the referral, our physiotherapist visits the client at home for an initial assessment in their real environment. We then develop a personalised, goal-based treatment plan with the client, their family and the referrer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How quickly do you respond to enquiries?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We aim to respond to referral enquiries within one business day. After that, we confirm whether we can take the referral and provide an estimated start date, usually within a few business days."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who provides the physiotherapy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ever Allied Health is led by Vanessa Tam, Principal Physiotherapist. Vanessa holds current AHPRA registration and meets compliance requirements for working in NDIS and aged care settings, including a current police check, NDIS Worker Screening clearance and up-to-date vaccination status."
+        }
       }
     ]
   }
@@ -333,6 +390,7 @@
 
       <div class="hero-content">
         <h1>Mobile physiotherapy for people <span style="white-space: nowrap">living <em>real lives</em>.</span></h1>
+        <p class="hero-location">Home-visit physiotherapy across Melbourne.</p>
         <p class="hero-tagline">We come to you. Because care should fit around a life, not the other way around.</p>
         <div class="hero-ctas">
           <a href="contact.html" class="btn-primary">Make a Referral</a>
@@ -452,6 +510,59 @@
 
           </div>
 
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         FAQ
+         ==================================================================== -->
+    <section class="faq" id="faq" aria-label="Frequently asked questions">
+      <div class="container">
+        <h2 class="section-heading">Frequently asked questions</h2>
+        <p class="faq-intro">Straight answers about mobile physiotherapy in Melbourne, home visits, service areas and funding.</p>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>What is mobile physiotherapy with Ever Allied Health?</summary>
+            <p>Ever Allied Health is a mobile physiotherapy practice. We visit clients at home across Melbourne, because that is where life actually happens and where the best care can be delivered. There is no clinic visit and no travel for the client.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which Melbourne areas do you cover?</summary>
+            <p>We are based in Rosanna and service clients across Melbourne's CBD, northern and eastern suburbs. Listed areas include Fawkner, Thomastown, Reservoir, Brunswick, Preston, Bundoora, Greensborough, Watsonia, Macleod, Rosanna, Heidelberg, Kew, Bulleen, Eltham, Ivanhoe, Doncaster and Templestowe. If your suburb is not listed, we also service surrounding areas in Melbourne's north and east. Contact us to confirm we can reach you.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Who do you see?</summary>
+            <p>We work with older adults and people living with disability who want to stay in their own homes. We also support clients returning home after hospital, surgery or an acute health event, and private clients who prefer physiotherapy at home.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What funding options do you accept?</summary>
+            <p>We accept NDIS funding for self-managed and plan-managed participants, My Aged Care Home Care Packages, Support at Home through the Commonwealth Home Support Programme, Chronic Disease Management GP Management Plans where a gap may apply, and private fee-for-service clients.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do private clients need a referral?</summary>
+            <p>Private clients can access mobile physiotherapy without a funding package or referral. You can call, email or complete the referral form. You do not need a formal referral document to start the conversation.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does a home visit work?</summary>
+            <p>After we confirm we can take the referral, our physiotherapist visits the client at home for an initial assessment in their real environment. We then develop a personalised, goal-based treatment plan with the client, their family and the referrer.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How quickly do you respond to enquiries?</summary>
+            <p>We aim to respond to referral enquiries within one business day. After that, we confirm whether we can take the referral and provide an estimated start date, usually within a few business days.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Who provides the physiotherapy?</summary>
+            <p>Ever Allied Health is led by Vanessa Tam, Principal Physiotherapist. Vanessa holds current AHPRA registration and meets compliance requirements for working in NDIS and aged care settings, including a current police check, NDIS Worker Screening clearance and up-to-date vaccination status.</p>
+          </details>
+        </div>
       </div>
     </section>
 

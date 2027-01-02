@@ -480,6 +480,7 @@
     '.wws-page-intro-text',
     '.wws-funding-subtitle',
     '.wws-service-subtitle',
+    '.faq-intro',
   ].forEach(function (sel) {
     document.querySelectorAll(sel).forEach(function (el) {
       watch(el, { delay: 100 });

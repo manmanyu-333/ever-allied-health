@@ -3,7 +3,7 @@
 ## What this project is
 Static marketing website for Ever Allied Health, a mobile physiotherapy practice in Melbourne run by Vanessa Tam. Three-page site. No framework, no build step — plain HTML/CSS/JS.
 
-Production domain: **everalliedhealth.com.au**
+Production domain: **https://www.everalliedhealth.com.au/**
 
 ---
 
@@ -66,7 +66,7 @@ git push origin main
 
 No extra auth steps needed — the PAT in the remote URL handles it.
 
-**Hosting pipeline:** The production domain is `everalliedhealth.com.au`, hosted on **Vercel**. Vercel auto-deploys on every push to `main` (no `vercel.json` in the repo — uses defaults for a static site). A static deploy completes in roughly 30 seconds. After deploy, do a hard refresh (Cmd+Shift+R) to bust browser cache for HTML; if the page still looks stale, check the Vercel dashboard to confirm the latest commit deployed successfully.
+**Hosting pipeline:** The production domain is `https://www.everalliedhealth.com.au/`, hosted on **Vercel**. The apex domain `everalliedhealth.com.au` redirects to the `www` host. `vercel.json` enables clean URLs and sends `X-Robots-Tag: noindex, nofollow` on `*.vercel.app` preview hosts. Canonical tags, the sitemap and structured data all use the `www` production URLs. Vercel auto-deploys on every push to `main`. A static deploy completes in roughly 30 seconds. After deploy, do a hard refresh (Cmd+Shift+R) to bust browser cache for HTML; if the page still looks stale, check the Vercel dashboard to confirm the latest commit deployed successfully.
 
 ---
 
@@ -115,6 +115,5 @@ Three named card styles are used across the site. Always use these names consist
 ## What's still placeholder / TODO
 - Team photo (`assets/team-photo.png`) is a placeholder div — real photo not yet added
 - Google Maps embed in the Service Area section is a placeholder
-- `og-image.jpg` for Open Graph sharing not yet created
-- `[phone]` in JSON-LD schema is still a placeholder
-- Social media URLs in JSON-LD are placeholders
+- Working social profile URLs, if the practice has them. Placeholder Facebook, Instagram and LinkedIn URLs were removed from JSON-LD because they were unverified or returned 404.
+- Published opening hours, if the practice wants them in structured data. The site currently says only that the phone is available during business hours.
